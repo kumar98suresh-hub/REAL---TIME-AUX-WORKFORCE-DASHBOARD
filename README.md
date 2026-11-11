@@ -1,2 +1,2 @@
 # REAL-TIME-AUX-WORKFORCE-DASHBOARD
-Real-Time AUX &amp; Workforce Dashboard built in Excel for Workforce Management and Operational Performance Monitoring.
+A Microsoft Excel dashboard designed for Real-Time Analysts, Workforce Management teams, and Operations leadership to monitor AUX utilization, queue health, staffing distribution, and customer support performance in real time.
