@@ -139,9 +139,11 @@ Supervisor Coverage	Workforce distribution by supervisor
 # Dashboard Screenshots
 
 **Excel Dashboard**
+
 <img width="1229" height="580" alt="image" src="https://github.com/user-attachments/assets/f6182674-4c0a-4b1e-9663-b0dd710c0719" />
 
 **Power BI Dashboard**
+
 <img width="769" height="506" alt="image" src="https://github.com/user-attachments/assets/802412bd-a5ff-4510-b28d-1e3b07be8b8c" />
 
 
