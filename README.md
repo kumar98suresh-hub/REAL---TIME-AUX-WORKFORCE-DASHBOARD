@@ -1,5 +1,7 @@
 # Real-Time Workforce Analytics Dashboard
-Project Overview
+
+**Project Overview**
+
 This project showcases the development of Real-Time Workforce Analytics Dashboards built using Microsoft Excel and Power BI to monitor workforce availability, AUX utilization, queue health, staffing allocation, and operational performance in a customer support environment.
 
 The dashboards provide a centralized and interactive view of workforce operations, helping Real-Time Analysts (RTA), Workforce Management (WFM) teams, Supervisors, and Operations Managers make data-driven decisions to improve service levels, optimize staffing, and manage queue performance.
